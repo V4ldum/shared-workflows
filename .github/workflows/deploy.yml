@@ -44,6 +44,7 @@ jobs:
                               apply \
                               --server-side \
                               --prune \
+                              --force-conflicts \
                               --applyset="configmaps/$PROJECT-apply-set" \
                               -n default \
                               -f "$MANIFEST"
